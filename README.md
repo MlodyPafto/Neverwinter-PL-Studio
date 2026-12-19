@@ -5,3 +5,5 @@ Nieoficjalne spolszczenie Neverwinter. Autor: Młody Pafto. Projekt w ciągłym 
 Pobierz instalator, zamknij grę i jej program startowy, a następnie uruchom pobrany plik i wybierz folder Neverwintera.
 
 Kolejne aktualizacje pobierzesz z poziomu programu Neverwinter PL Studio.
+
+Odpal gre w języku Angielskim przez Launcher. Dobrej zabawy!
